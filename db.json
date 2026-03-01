@@ -1,0 +1,23 @@
+{
+  "empleados": [
+    {
+      "id": 1,
+      "nombre": "Miguel Martinez",
+      "cargo": "Administrador",
+      "estado": "Activo"
+    },
+    {
+      "cargo": "Supervisor",
+      "estado": "Inactivo"
+    }
+  ],
+  "registros": [
+    {
+      "id": 1,
+      "empleadoId": 1,
+      "tipo": "Ingreso",
+      "fecha": "2026-03-01",
+      "hora": "08:00"
+    }
+  ]
+}
